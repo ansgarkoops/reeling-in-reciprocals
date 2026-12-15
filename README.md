@@ -9,6 +9,8 @@ $$\frac{n}{\,(n-1)\,/\,\bigl((n-2)\,/\,(\cdots/(2/1))\bigr)\,} = \frac{n!!}{(n-1
 
 For n = 6: 6/(5/(4/(3/(2/1)))) = (6×4×2)/(5×3×1) = 6!!/5!!.
 
+The animation is also on Wikimedia Commons: Nested division and double factorials (n=6).gif
+
 ## What you see
 
 One fraction bar keeps turning, like a reel. The rest of the formula waits on a line on either side.
