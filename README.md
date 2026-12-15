@@ -1,4 +1,4 @@
-<!-- version 5 -->
+<!-- version 6 -->
 # Reeling in reciprocals
 
 ![Animation: 6/(5/(4/(3/(2/1)))) turning into (6×4×2)/(5×3×1) = 6!!/5!!](reeling_in_reciprocals.gif)
@@ -9,7 +9,7 @@ $$\frac{n}{\,(n-1)\,/\,\bigl((n-2)\,/\,(\cdots/(2/1))\bigr)\,} = \frac{n!!}{(n-1
 
 For n = 6: 6/(5/(4/(3/(2/1)))) = (6×4×2)/(5×3×1) = 6!!/5!!.
 
-The animation is also on Wikimedia Commons: Nested division and double factorials (n=6).gif
+The animation is also on Wikimedia Commons: [Nested division and double factorials (n=6).gif](https://commons.wikimedia.org/wiki/File:Nested_division_and_double_factorials_%28n%3D6%29.gif)
 
 ## What you see
 
